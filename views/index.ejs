@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+
+    <div class="left-panel">
+
+        <div class="icon-circle">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <h1>Welcome!</h1>
+
+        <p>
+            Please fill in your details to complete your
+            student registration.
+        </p>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="right-panel">
+
+        <h1>Student Registration Form</h1>
+
+        <form action="/submit" method="POST">
+
+            <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter your Full Name"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-envelope"></i>
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your Email"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-phone"></i>
+                <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Enter your Phone Number"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <select name="course" required>
+
+                    <option value="">Select Course</option>
+
+                    <option>Full Stack Development</option>
+
+                    <option>Java Development</option>
+
+                    <option>Python Development</option>
+
+                    <option>Artificial Intelligence</option>
+
+                    <option>Machine Learning</option>
+
+                    <option>Data Science</option>
+
+                </select>
+
+            </div>
+
+            <button type="submit">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+                Submit Registration
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
